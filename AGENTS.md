@@ -32,6 +32,7 @@ None yet. Each experiment card carries its own build and run commands.
 | `README.md` | the idea, open questions, results, reporting rules, related work, decisions |
 | `AGENTS.md` | this file |
 | `CLAUDE.md` | imports this file |
+| `gemma-4-12b/` | condensed record of the initial step on Gemma 4 12B; closed, do not extend |
 
 Add a row for each top-level folder you create.
 

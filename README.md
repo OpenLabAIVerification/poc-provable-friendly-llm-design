@@ -14,7 +14,7 @@ A proof system computes on integers, with additions, multiplications and table l
 
 ## Status
 
-Active. Quality is measured on one model, Gemma 4 12B, with the weights unchanged. No proof has been generated, so nothing here says yet whether the converted model is easier to prove. The experiment cards, scripts and result files behind the numbers are being cleaned and moved into this repository.
+Active. The initial step, on Gemma 4 12B with the weights unchanged, is closed: its 26 experiments are condensed in [`gemma-4-12b/`](gemma-4-12b/README.md). The project continues on Qwen3.6-35B-A3B. No proof has been generated, so nothing here says yet whether the converted model is easier to prove.
 
 ## The idea
 
@@ -38,6 +38,8 @@ Quality and proof cost are measured separately. One does not predict the other.
 | 6 | Out of scope | Training and provable training. Adapting a proof system. Any claim that the converted model is equivalent to the original. Inference speed. |
 
 ## Results so far
+
+All from the initial step on Gemma 4 12B. The record of each experiment is in [`gemma-4-12b/`](gemma-4-12b/README.md).
 
 ### 1. Can the nonlinear parts be replaced?
 
