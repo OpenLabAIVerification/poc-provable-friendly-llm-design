@@ -4,14 +4,14 @@ Instructions for coding agents and humans working in this repository. `CLAUDE.md
 
 ## Project
 
-A proof of concept for provable-friendly LLM design. Three questions: can the nonlinear parts of an LLM be replaced by piecewise polynomials, how much does that change model quality, and is the result easier to prove? Lookup tables appear only in the naive fixed-point baseline; they are not a competing approach here. `README.md` holds the claim, setting, mechanism and success criterion. Where one is still open, ask the maintainer before building on an assumption.
+A proof of concept for provable-friendly LLM design. Three questions: can the nonlinear parts of an LLM be replaced by piecewise polynomials, how much does that change model quality, and is the result easier to prove? On Gemma 4 12B, lookup tables appear only in the naive fixed-point baseline. On Qwen3.6-35B-A3B a lookup-table version was run next to the polynomial one, and the comparison is closed (README, Decisions). `README.md` holds the claim, setting, mechanism and success criterion. Where one is still open, ask the maintainer before building on an assumption.
 
 ## Rules
 
 1. **Quality and proof cost are separate.** Never claim a proof-cost saving from perplexity, parameter count, polynomial degree, inference speed or a count of checks alone. A proof-cost result comes from a proof system that ran.
 2. **A converted model is a different model.** A proof of the converted model's execution does not show that it gives the same outputs as the original. Quality numbers are empirical.
 3. **Say which arithmetic a result is about.** Fixed-point encoding, finite-field constraints, simulated quantisation in float, and provable training are four different things. A step that still runs in float is named in the result.
-4. **Name the exact model.** File name, hash, quantisation and runtime commit. Never swap in a similarly named model. Qwen3.6-35B-A3B is the named next candidate.
+4. **Name the exact model.** File name, hash, quantisation and runtime commit. Never swap in a similarly named model. Qwen3.6-35B-A3B is the model of the second step.
 5. **Write the card before the run.** Each experiment states its question, what varies, what stays fixed, what is measured, and how each possible outcome will be read. Findings are reported against that reading. A result the card did not anticipate is labelled as such.
 6. **Every comparison has its controls.** A repeat of the original model gives the noise. A run of the modified build with every change switched off must match the reference exactly before any modified run counts.
 7. **Never fabricate or round away results.** A failed or stopped run is kept with its command, exit code and last lines. Report intervals and sample sizes, never a single best run.
@@ -33,6 +33,7 @@ None yet. Each experiment card carries its own build and run commands.
 | `AGENTS.md` | this file |
 | `CLAUDE.md` | imports this file |
 | `gemma-4-12b/` | condensed record of the initial step on Gemma 4 12B; closed, do not extend |
+| `qwen3.6-35b-a3b/` | condensed record of the second step on Qwen3.6-35B-A3B; closed, do not extend |
 
 Add a row for each top-level folder you create.
 
