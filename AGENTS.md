@@ -39,7 +39,7 @@ Add a row for each top-level folder you create.
 
 ## Knowledge base
 
-Shared findings live in https://github.com/ai-verification-observatory/knowledge-base.
+Shared findings live in https://github.com/OpenLabAIVerification/knowledge-base.
 
 - Before starting a task, read `index.md`, the track this project is listed under, and the findings that name that track. Do not repeat an approach a finding already ruled out without saying what is different.
 - When a run produces a result, positive or negative, draft a finding from `templates/finding.md` and open a pull request to the knowledge base, following its `AGENTS.md`. Link the commit and command that produced it. A human on the project reviews and merges it.

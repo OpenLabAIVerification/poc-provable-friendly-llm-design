@@ -2,7 +2,7 @@
 
 The condensed record of the project's first step: 26 experiments on Gemma 4 12B with the weights unchanged, run in November 2026. This step is closed. The project continues on Qwen3.6-35B-A3B, with its own plan.
 
-Each row below is one experiment: its question and its result. The full experiment write-ups, scripts and result files are not published here. They can be added on request: [open an issue](https://github.com/ai-verification-observatory/poc-provable-friendly-llm-design/issues).
+Each row below is one experiment: its question and its result. The full experiment write-ups, scripts and result files are not published here. They can be added on request: [open an issue](https://github.com/OpenLabAIVerification/poc-provable-friendly-llm-design/issues).
 
 ## What this step showed
 
