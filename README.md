@@ -6,7 +6,7 @@
 
 [![Status: polynomial question closed](https://img.shields.io/badge/status-polynomial%20question%20closed-lightgrey)](#status)
 [![Proof cost: not measured](https://img.shields.io/badge/proof%20cost-not%20measured-lightgrey)](#3-is-it-easier-to-prove)
-[![AI Verification Observatory](https://img.shields.io/badge/org-AI%20Verification%20Observatory-0a3d62)](https://github.com/ai-verification-observatory)
+[![AI Verification Observatory](https://img.shields.io/badge/org-AI%20Verification%20Observatory-0a3d62)](https://github.com/OpenLabAIVerification)
 
 </div>
 
@@ -159,8 +159,8 @@ The full rules for contributors and coding agents are in [AGENTS.md](AGENTS.md).
 
 ## Repository
 
-Maintained by [@linkofrivia](https://github.com/linkofrivia), in the [AI Verification Observatory](https://github.com/ai-verification-observatory). It complements [inference-proofs](https://github.com/ai-verification-observatory/inference-proofs), which measures today's provers on unmodified models. Each result is recorded as a finding in the [knowledge base](https://github.com/ai-verification-observatory/knowledge-base).
+Maintained by [@linkofrivia](https://github.com/linkofrivia), in the [AI Verification Observatory](https://github.com/OpenLabAIVerification). It complements [inference-proofs](https://github.com/OpenLabAIVerification/inference-proofs), which measures today's provers on unmodified models. Each result is recorded as a finding in the [knowledge base](https://github.com/OpenLabAIVerification/knowledge-base).
 
 Code is licensed under [Apache-2.0](LICENSE). The organisation's default for text, data and results is CC BY 4.0; that licence file is not added here yet.
 
-The most useful contribution right now is a measured proving time for one replaced function, as a cubic and as a lookup table, in any prover. [Open an issue](https://github.com/ai-verification-observatory/poc-provable-friendly-llm-design/issues).
+The most useful contribution right now is a measured proving time for one replaced function, as a cubic and as a lookup table, in any prover. [Open an issue](https://github.com/OpenLabAIVerification/poc-provable-friendly-llm-design/issues).

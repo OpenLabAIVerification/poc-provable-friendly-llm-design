@@ -2,7 +2,7 @@
 
 The condensed record of the project's second step: 7 experiments and 4 short checks on Qwen3.6-35B-A3B with the weights unchanged, run from 25 November to 7 December 2026.
 
-Each row below is one experiment or check: its question and its result. The full write-ups, scripts and result files are not published here. They can be added on request: [open an issue](https://github.com/ai-verification-observatory/poc-provable-friendly-llm-design/issues).
+Each row below is one experiment or check: its question and its result. The full write-ups, scripts and result files are not published here. They can be added on request: [open an issue](https://github.com/OpenLabAIVerification/poc-provable-friendly-llm-design/issues).
 
 ## What this step showed
 
